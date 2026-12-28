@@ -2,5 +2,5 @@
 // implementação do Apps Script (termina em /exec). Não é um segredo:
 // sem o código enviado por email ninguém consegue entrar.
 window.VISTORIAS_CONFIG = {
-  enderecoServidor: 'https://script.google.com/macros/s/COLE_AQUI_O_ID_DA_IMPLEMENTACAO/exec',
+  enderecoServidor: 'https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbwbLkV7s9CUyE6FyDKmext08BcIRfpJl0eESnzjpHcxaYLe4gf0alj-CmO0gRTB-0fJ9w/exec',
 };
